@@ -1,0 +1,146 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    outline: none;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body{
+    background: rgb(147, 180, 216);
+    padding-top: 9rem;
+}
+
+.container{
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 2rem 0;
+    display: grid;
+    place-items: center;
+    gap: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 0 5px rgba(19, 104, 141, 0.2);
+    background: rgb(92, 161, 235);
+}
+.container h1{
+    color: #fff;
+    font-size: clamp(50px, 5vw, 50px);
+}
+.container form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 7px;
+}
+
+.container form input{
+    width: 250px;
+    height: 40px;
+    border-radius: 4px;
+    font-size: 15px;
+    padding: 1rem;
+}
+
+.container form button{
+    width: 100px;
+    height: 40px;
+    border-radius: 4px;
+    font-size: 15px;
+    transition: 0.2 ease-in-out;
+    cursor: pointer;
+    &:hover{
+        background-color: yellow;
+    }
+}
+
+.card-name h3{
+    text-transform: uppercase;
+    color: #fff;
+    font-size: clamp(30px, 5vw, 30px);
+    text-align: center;
+    
+}
+
+.card-name h3 span{
+    text-transform: none;
+    color: yellow;
+}
+
+.card-boxs{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    border-radius: 10px;
+}
+
+.card-boxs img{
+    width: 150px;
+}
+
+.card-temp{
+    width: 100%;
+    color: white;
+    font-size: 20px;
+}
+.card-temp span{
+    font-weight: bold;
+    font-size: 40px;
+    color: yellow;
+}
+
+.card-map iframe{
+    border-radius: 7px;
+}
+
+.loader{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    border: 3px solid;
+    border-color: #fff #fff transparent ;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+.loader::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    width: 24px;
+    height: 24px;
+    border: 1px solid yellow;
+    border-radius: 50%;
+    animation: rotationBack 0.5s linear infinite;
+    transform-origin: center center;
+}
+
+@keyframes rotation{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+@keyframes rotation{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(-360deg);
+    }
+}
